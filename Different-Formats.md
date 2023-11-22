@@ -41,3 +41,6 @@
    * Rt: A 5 bit 2nd register operand
    * Rs: A 5 bit 1st register operand
    * Opcode: A 6 bit operation code that is always zero
+
+ ** Example**
+1. add $s0, $s1, $s2
