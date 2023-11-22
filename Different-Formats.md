@@ -12,3 +12,22 @@
   1. I-format 
   2. J-format
   3. R-format
+
+
+## 1. I-format 
+
+
+
+
+
+## 2. J-format 
+
+
+
+
+
+
+
+
+## 3. R-format 
+
