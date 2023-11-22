@@ -1,7 +1,8 @@
 # MIPS Instruction Formats
 * All MIPS instructions are encoded in binary.
 * They are 32 bits long.
-  Example::
+
+  Example:
 >             001000 10011010100000000000000100
 >             000010 00000000000000000100000001
 >             000000 10001100101000000000100000
