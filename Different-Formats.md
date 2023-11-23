@@ -68,7 +68,6 @@ Example: jump to target address 1000
 * R-format instructions in MIPS are used when all the data values used by the instruction are located in registers. They are identified by an opcode of 0, and are differentiated by their function values. 
 * The format for R-type instructions is: OP, rd, rs, rt, shamt, funct
    * Opcode: A 6 bit operation code that is always zero
-   * R-type instructions contain 6 fields: 
    * Funct: A 6 bit function code that identifies the specific R-format instruction
    * Shamt: A 5 bit shift amount
    * Rd: A 5 bit register destination
