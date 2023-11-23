@@ -62,4 +62,6 @@ ra | 31 | Return Address
    * Opcode: A 6 bit operation code that is always zero
 
 **Example**
-1. add $s0, $s1, $s2
+1. add $s0, $s1, $s2 (registers 16, 17, 18)
+
+![rformat](https://github.com/Shreyast27/Computer-architecture/assets/126799964/9c954d8b-73a1-47d2-8eea-6299028bbff6)
