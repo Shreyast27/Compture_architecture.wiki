@@ -32,6 +32,16 @@ ra | 31 | Return Address
 
 
 ## 1. I-format 
+* I-format (Immediate-format) instructions in MIPS architecture are primarily designed for operations that involve immediate values (constants) and 
+  memory access with offsets.
+* It has  2 registers and a constant value immediately present in the instruction.
+
+### Structure of I-Format Instructions:
+![i format](https://github.com/Shreyast27/Computer-architecture/assets/126143349/8e954579-a513-4020-9ad0-19b810edb32c)
+
+
+
+
 
 
 
