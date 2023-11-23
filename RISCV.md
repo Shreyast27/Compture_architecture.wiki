@@ -46,6 +46,14 @@ add $a1, $a2, $a3
 0000000|00111|00110|000|00101|0110011
 7 bits|5 bits|5 bits|3 bits|5 bits|7 bits
 
+Now group these binary digits in set of 4 we get:
+
+0000 0000 0111 0011 0000 0010 1011 0011
+
+The equivalent machine code in hexadecimal format will be:
+
+0x 007302b3
+
 ### I-Type
 * Similar to R-format.
 * The key difference between R-format and I-format is that the rs2 and funct7 of R-format is replaced by 12-bit signed immediate i.e., imm[11:0] in I-format.
