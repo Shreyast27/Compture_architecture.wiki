@@ -31,12 +31,20 @@ The function (7 bits and 3 bits respectively) with opcode tells computer what op
 
 **R Format Example**
 
+(Assembly code)
+
 add $a1, $a2, $a3
 
+(Field values in decimal)
 |**funct7**| **rs2**| **rs1**| **funct3**| **rd**| **opcode**|
 |:--------|:-------|:-------|:-------|:-------|:-------|
 0|7|6|0|5|51
 
+(Field values in binary)
+|**funct7**| **rs2**| **rs1**| **funct3**| **rd**| **opcode**|
+|:--------|:-------|:-------|:-------|:-------|:-------|
+0000000|00111|00110|000|00101|0110011
+7 bits|5 bits|5 bits|3 bits|5 bits|7 bits
 
 ### I-Type
 * Similar to R-format.
