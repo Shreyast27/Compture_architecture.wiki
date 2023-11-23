@@ -136,5 +136,55 @@ and immediate | andi $1, $2, 100 | $1=$2&100
 shift left logical | sll $1,$2,10 | $1=$2<<10
 shift right logical | srl $1,$2,10  | $1=$2>>10 
 
+## 3.Data Transfer
+Instruction |Example | Meaning
+-- | -- | --
+load word | lw $1,100($2) | $1=Memory[$2+100]
+store word | sw $1,100($2) | Memory[$2+100]=$1
+load upper immediate | lui $1,100 | $1=100x2^16
+load address | la $1,label | $1=Address of label
+load immediate | li $1,100 | $1=100
+move from hi | mfhi $2 | $2=hi
+move from lo | move from lo | $2=lo
+move | move $1,$2 | $1=$2
 
+## 4. Conditional Branch
+Instruction |Example | Meaning
+-- | -- | --
+branch on equal | beq $1,$2,100 | if($1==$2) go to PC+4+100
+branch on not equal | bne $1,$2,100 | if($1!=$2) go to PC+4+100
+branch on greater than | bgt $1,$2,100 | if($1>$2) go to PC+4+100
+branch on greater than or equal | bge $1,$2,100 | if($1>=$2) go to PC+4+100
+branch on less than | blt $1,$2,100 | if($1<$2) go to PC+4+100
+branch on less than or equal | ble $1,$2,100 | if($1<=$2) go to PC+4+100
+
+## 5.Comparision 
+Instruction |Example | Meaning
+-- | -- | --
+set on less than | slt $1,$2,$3 | if($2<$3)$1=1; else $1=0
+set on less than immediate | slti $1,$2,100 | if($2<100)$1=1; else $1=0
+
+## 6.Unconditional jump
+Instruction |Example | Meaning
+-- | -- | --
+jump | j 1000 | go to address 1000
+jump register | jr $1 | go to address stored in $1
+jump and link | jal 1000 | $ra=PC+4; go to address 1000
+
+## 7.system calls
+Instruction | Meaning | Example 
+-- | -- | --
+print_int | Print integer number (32 bit) | $a0 = integer to be printed
+print_float | Print floating-point number (32 bit) | $f12 = float to be printed
+print_double | Print floating-point number (64 bit) | $f12 = double to be printed
+print_string | Print null-terminated character string | $a0 = address of string in memory
+read_int | Read integer number from user | -
+read_float | Read floating-point number from user | -
+read_double | Read double floating-point number from user | -
+read_string | Works the same as Standard C Library fgets() function | $a0 = memory address of string input buffer $a1 = length of string buffer (n)
+sbrk | Returns the address to a block of memory containing n additional bytes.(Useful for dynamic memory allocation) | $a0 = amount 
+exit | Stop program from running | -
+print_char | Print character | $a0 = character to be  printed
+read_char | Read character from user | -
+exit2 | Stops program from running and returns an integer | $a0 = result (integer number)
 
