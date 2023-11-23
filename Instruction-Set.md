@@ -3,12 +3,12 @@
 
 Instruction |  Example| Meaning  |  Comments
 -- | -- | -- | --
-add | add  $1, $2, $3 | Constant 0
-subtract | sub $1 , $2, $3 | Reserved for the assembler
-add immediate | addi $1, $2, 100 | Result Registers
-add unsigned | 4 - 7 | Argument Registers 1 · · · 4
-subtract unsigned | 8 - 15, 24 - 25 | Temporary Registers 0 · · · 9
-add immediate unsigned | 16 - 23 | Saved Registers 0 · · · 7
-Multiply | 26 - 27 | Kernel Registers 0 · · · 1
-Divide | 28 | Global Data Pointer.
+add | add  $1, $2, $3 | $1=$2+$3 |
+subtract | sub $1 , $2, $3 | $1=$2-$3 |
+add immediate | addi $1, $2, 100 | $1=$2+100 | "Immediate" means a constant number
+add unsigned | addu $1,$2,$3 | $1=$2+$3 | Values are treated as unsigned integers, not two's complement integers
+subtract unsigned | subu $1,$2,$3 | $1=$2-$3 | Values are treated as unsigned integers, not two's complement integers
+Multiply | mult $2,$3 | $hi,$low=$2*$3 | Upper 32 bits stored in special register hi Lower 32 bits stored in special register lo
+Divide | div $2,$3 | $hi,$low=$2/$3 | Remainder stored in special register hi Quotient stored in special register lo
+
 
