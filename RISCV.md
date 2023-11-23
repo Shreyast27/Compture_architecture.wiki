@@ -54,7 +54,7 @@ Now group these binary digits in set of 4 we get:
 
 The equivalent machine code in hexadecimal format will be:
 
-0x 007302b3
+0x 007302B3
 
 ### S-Type
 3 register operands
@@ -89,11 +89,11 @@ sw x7, -6(x19)
 
 Now group these binary digits in set of 4 we get:
 
-0000 0000 0111 0011 0000 0010 1011 0011
+1111 1110 0111 1001 1010 1101 0010 0011
 
 The equivalent machine code in hexadecimal format will be:
 
-0x 007302b3
+0x FE79AD23
 
 
 ### I-Type
