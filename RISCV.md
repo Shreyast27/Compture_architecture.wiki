@@ -35,6 +35,8 @@ The function (7 bits and 3 bits respectively) with opcode tells computer what op
 
 add $a1, $a2, $a3
 
+add x5, x6, x7
+
 (Field values in decimal)
 |**funct7**| **rs2**| **rs1**| **funct3**| **rd**| **opcode**|
 |:--------|:-------|:-------|:-------|:-------|:-------|
@@ -66,6 +68,33 @@ Other Fields
 The function (3 bits) with opcode tells computer what operation to perform.
 <img src="https://github.com/Shreyast27/Computer-architecture/assets/102989131/91be2f03-0f57-448d-af6a-21b01d3d591b" width=700>
 
+**S Format Example**
+
+(Assembly code)
+
+sw t2, -6(s3) 
+
+sw x7, -6(x19)
+
+(Field values in decimal)
+|**imm[11:5]**| **rs2**| **rs1**| **funct3**| **imm[4:0]**| **opcode**|
+|:--------|:-------|:-------|:-------|:-------|:-------|
+1111111|7|19|2|11010|35
+
+(Field values in binary)
+|**funct7**| **rs2**| **rs1**| **funct3**| **rd**| **opcode**|
+|:--------|:-------|:-------|:-------|:-------|:-------|
+1111111|00111|10011|010|11010|0100011
+7 bits|5 bits|5 bits|3 bits|5 bits|7 bits
+
+Now group these binary digits in set of 4 we get:
+
+0000 0000 0111 0011 0000 0010 1011 0011
+
+The equivalent machine code in hexadecimal format will be:
+
+0x 007302b3
+
 
 ### I-Type
 * Similar to R-format.
@@ -82,15 +111,6 @@ The function (3 bits) with opcode tells computer what operation to perform.
 
 **immediate (12):** 12-bit immediate must be extended to 32 bits – always sign-extended to 32-bits before use in an arithmetic operation. We can represent 2^12 different immediates.
 
-**Example:**
-* addi x15, x1, -50
-* for an addi instruction we have opcode as 0010011 and func3 field as 000.
-* X15 is destination register, x1 is source register and -50 represents immediate bits.
-
-![i format example drawio](https://github.com/Shreyast27/Computer-architecture/assets/109354926/ed858dfb-2888-45a7-8b2d-abd9748179e5)
-
-Here -50 in binary form is 110010. Since it is signed number, the remaining bits of immediate field are sign extended(1 is inserted in remaining bit positions).
-
 ### U-Type:
 * Sometimes the immediate value may extend 12 bits then we cannot use I-format.
 * So to deal with this a new format called U-format is introduced.
@@ -102,13 +122,3 @@ Used for two instructions
 * **LUI** – Load Upper Immediate
 * **AUIPC** – Add Upper Immediate to PC
 
-**LUI:**
-* lui writes the upper 20 bits of the destination with the immediate value, and clears the lower 12 bits 
-* Together with an addi to set low 12 bits, can create any 32-bit value in a register using two instructions (lui/addi).
-**lui x10, 0x87654                                      x10 = 0x87654000 **
-**addi x10, x10, 0x321                                  x10 = 0x87654321**
-
-**AUIPC:**
-* Adds upper immediate value to PC and places result in destination register 
-* Used for PC-relative addressing 
- **Label: auipc x10, 0** – Puts address of label into x10
