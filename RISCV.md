@@ -93,3 +93,13 @@ Used for two instructions
 * **LUI** – Load Upper Immediate
 * **AUIPC** – Add Upper Immediate to PC
 
+**LUI:**
+* lui writes the upper 20 bits of the destination with the immediate value, and clears the lower 12 bits 
+* Together with an addi to set low 12 bits, can create any 32-bit value in a register using two instructions (lui/addi).
+**lui x10, 0x87654                                      x10 = 0x87654000 **
+**addi x10, x10, 0x321                                  x10 = 0x87654321**
+
+**AUIPC:**
+* Adds upper immediate value to PC and places result in destination register 
+* Used for PC-relative addressing 
+ **Label: auipc x10, 0** – Puts address of label into x10
