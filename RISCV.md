@@ -89,6 +89,7 @@ The function (3 bits) with opcode tells computer what operation to perform.
 
 ![i format example drawio](https://github.com/Shreyast27/Computer-architecture/assets/109354926/ed858dfb-2888-45a7-8b2d-abd9748179e5)
 
+Here -50 in binary form is 110010. Since it is signed number, the remaining bits of immediate field are sign extended(1 is inserted in remaining bit positions).
 
 ### U-Type:
 * Sometimes the immediate value may extend 12 bits then we cannot use I-format.
