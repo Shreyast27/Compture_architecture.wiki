@@ -85,7 +85,8 @@ sw $t0, 4($s1)
 
 ![store1 (1)](https://github.com/Shreyast27/Computer-architecture/assets/126143349/c4993c81-92f8-4fdd-9fc7-9ddec3e08138)
 
-![store (1)](https://github.com/Shreyast27/Computer-architecture/assets/126143349/07f27413-a83c-4d7a-8c62-5335ed22aaea)
+![store (2)](https://github.com/Shreyast27/Computer-architecture/assets/126143349/289386ff-1e26-4ce6-bdbd-30cdcbee6354)
+
 
 
 
