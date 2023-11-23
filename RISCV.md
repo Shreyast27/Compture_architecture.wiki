@@ -55,7 +55,15 @@ The equivalent machine code in hexadecimal format will be:
 0x 007302b3
 
 ### S-Type
+3 register operands
+* rs1 - base register
+* rs2 - value to be stored to memory
+* imm - 12 bit 2's complement immediate
 
+Other Fields
+* opcode, funct3
+
+The function (3 bits) with opcode tells computer what operation to perform.
 
 ### I-Type
 * Similar to R-format.
