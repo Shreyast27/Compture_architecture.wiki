@@ -37,6 +37,23 @@ ra | 31 | Return Address
 * It has  2 registers and a constant value immediately present in the instruction.
 
 ### Structure of I-Format Instructions:
+![new1](https://github.com/Shreyast27/Computer-architecture/assets/126143349/1bc7ba45-f182-4a6f-9fbf-9f65c948b862)
+
+The I-format instructions in MIPS consist of the following components:
+
+1. Opcode (Operation Code): Specifies the operation to be performed.
+2. Source Register (rs): Indicates the source register for the operation.
+3. Destination Register (rt): Specifies the destination register for storing results.
+4. Immediate Value (16 bits): Represents the immediate value or constant used in the operation.
+
+### Advantages : 
+
+* Memory Access: Specifically for accessing memory by using immediate values as offsets to load or store data.
+* Simpler Arithmetic with Constants: Convenient for simpler arithmetic operations that include constants along with register values.
+
+### Examples : addi $t2, $s3, 4
+
+
 ![i format](https://github.com/Shreyast27/Computer-architecture/assets/126143349/8e954579-a513-4020-9ad0-19b810edb32c)
 
 
