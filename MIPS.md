@@ -63,10 +63,31 @@ The I-format instructions in MIPS consist of the following components:
 * Memory Access: Specifically for accessing memory by using immediate values as offsets to load or store data.
 * Simpler Arithmetic with Constants: Convenient for simpler arithmetic operations that include constants along with register values.
 
-### Examples : addi $t2, $s3, 4
+### Examples : 
+
+### 1. adding the contents of register with constant value and put it in the temporary register
+addi $t2, $s3, 4
 
 
 ![i format](https://github.com/Shreyast27/Computer-architecture/assets/126143349/8e954579-a513-4020-9ad0-19b810edb32c)
+
+### 2. loading the contents of the data from memory to temporary register
+
+lw $t0, 4($s2) 
+
+![load1 (1)](https://github.com/Shreyast27/Computer-architecture/assets/126143349/003dfb98-6a3e-443a-9760-e7a8b0ac23bc)
+
+![load](https://github.com/Shreyast27/Computer-architecture/assets/126143349/f9d8a2b3-a1ce-45ea-8d25-50c851056f07)
+
+### 3. storing the data from temporary register to a memory
+
+sw $t0, 4($s1) 
+
+![store1 (1)](https://github.com/Shreyast27/Computer-architecture/assets/126143349/c4993c81-92f8-4fdd-9fc7-9ddec3e08138)
+
+![store (1)](https://github.com/Shreyast27/Computer-architecture/assets/126143349/07f27413-a83c-4d7a-8c62-5335ed22aaea)
+
+
 
 
 
