@@ -54,6 +54,9 @@ The equivalent machine code in hexadecimal format will be:
 
 0x 007302b3
 
+### S-Type
+
+
 ### I-Type
 * Similar to R-format.
 * The key difference between R-format and I-format is that the rs2 and funct7 of R-format is replaced by 12-bit signed immediate i.e., imm[11:0] in I-format.
