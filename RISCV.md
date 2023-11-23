@@ -38,7 +38,7 @@ add $a1, $a2, $a3
 0|7|6|0|5|51
 
 
-### I-format:
+### I-Type
 * Similar to R-format.
 * The key difference between R-format and I-format is that the rs2 and funct7 of R-format is replaced by 12-bit signed immediate i.e., imm[11:0] in I-format.
 * Imm[x] bits are always sign extended and generally packed towards leftmost available bits.
@@ -46,6 +46,9 @@ add $a1, $a2, $a3
 ![i-format drawio](https://github.com/Shreyast27/Computer-architecture/assets/109354926/2dbedc6f-3de9-45f3-8479-9b06b0e93701)
 
 **opcode (7 bits):** uniquely specifies the instruction 
+
 **rs1 (5 bits):** specifies a register source operand 
+
 **rd (5 bits):** specifies destination register that receives result of computation
+
 **immediate (12):** 12-bit immediate must be extended to 32 bits – always sign-extended to 32-bits before use in an arithmetic operation. We can represent 2^12 different immediates.
