@@ -38,13 +38,18 @@ ra | 31 | Return Address
 
 
 ## 2. J-format 
+* The J format is often used for jump or branch instructions, which involve changing the program counter to jump to a different instruction.
+* since the addressess are large in J format it has the most space for an immediate value compared to other formats. i.e 26 bits are allocated for immediate value, which is got by discarding the higher-order 4 bits and lower-order 2 bits(which will always be 00 since addresses are multiples of 4)of the 32bit address value.
 
+J instructions have the following machine-code format:
+                        opcode (address)
 
+opcode:The 6 bit opcode corresponding to the particular jump command.
+address:A 26-bit shortened address of the destination.
 
-
-
-
-
+Example: jump to target address 1000
+           
+         J 1000
 
 ## 3. R-format 
 
