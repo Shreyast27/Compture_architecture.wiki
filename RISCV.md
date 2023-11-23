@@ -122,3 +122,13 @@ Used for two instructions
 * **LUI** – Load Upper Immediate
 * **AUIPC** – Add Upper Immediate to PC
 
+## Load and Store Instructions
+
+RISCV32 is a load-store architecture, where only load and store instructions access memory and arithmetic instructions only operate on CPU registers.
+
+<img width="700" alt="image" src="https://github.com/Shreyast27/Computer-architecture/assets/102989131/05b9c97f-2453-46ed-b496-4a7d83d421f0">
+
+* Loads are encoded in the I-type format and stores are S-type
+* Load and store instructions transfer a value between the registers and memory
+* The LW instruction loads a 32-bit value from memory into rd
+* Stores copy the value in register rs2 to memory
