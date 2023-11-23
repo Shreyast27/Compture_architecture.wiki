@@ -65,6 +65,9 @@ ra | 31 | Return Address
 1. add $s0, $s1, $s2 (registers 16, 17, 18)
 
 ![rformat drawio](https://github.com/Shreyast27/Computer-architecture/assets/126799964/0e2eebce-9d47-442a-b34a-44115c4667ed)
-### Representation
+
+### Representation in 3 different level
+![Untitled Diagram drawio](https://github.com/Shreyast27/Computer-architecture/assets/126799964/f16494ab-4228-40f2-99aa-309560120c20)
+
 
 
