@@ -64,6 +64,8 @@ Other Fields
 * opcode, funct3
 
 The function (3 bits) with opcode tells computer what operation to perform.
+<img src="https://github.com/Shreyast27/Computer-architecture/assets/102989131/91be2f03-0f57-448d-af6a-21b01d3d591b" width=700>
+
 
 ### I-Type
 * Similar to R-format.
