@@ -52,7 +52,7 @@ ra | 31 | Return Address
 ## 3. R-format 
 
 * R-format instructions in MIPS are used when all the data values used by the instruction are located in registers. They are identified by an opcode of 0, and are differentiated by their function values. 
-* The format for R-type instructions is: OP, rd, rs, rt. 
+* The format for R-type instructions is: OP, rd, rs, rt, shamt, funct
    * R-type instructions contain 6 fields: 
    * Funct: A 6 bit function code that identifies the specific R-format instruction
    * Shamt: A 5 bit shift amount
@@ -64,4 +64,7 @@ ra | 31 | Return Address
 **Example**
 1. add $s0, $s1, $s2 (registers 16, 17, 18)
 
-![rformat](https://github.com/Shreyast27/Computer-architecture/assets/126799964/9c954d8b-73a1-47d2-8eea-6299028bbff6)
+![rformat drawio](https://github.com/Shreyast27/Computer-architecture/assets/126799964/0e2eebce-9d47-442a-b34a-44115c4667ed)
+### Representation
+
+
