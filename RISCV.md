@@ -52,3 +52,15 @@ add $a1, $a2, $a3
 **rd (5 bits):** specifies destination register that receives result of computation
 
 **immediate (12):** 12-bit immediate must be extended to 32 bits – always sign-extended to 32-bits before use in an arithmetic operation. We can represent 2^12 different immediates.
+
+### U-Type:
+* Sometimes the immediate value may extend 12 bits then we cannot use I-format.
+* So to deal with this a new format called U-format is introduced.
+
+![u-format drawio](https://github.com/Shreyast27/Computer-architecture/assets/109354926/d42116d2-149a-46f1-b2cd-33c030c715be)
+
+It has 20-bits immediate, one destination register rd and opcode.
+Used for two instructions
+* **LUI** – Load Upper Immediate
+* **AUIPC** – Add Upper Immediate to PC
+
