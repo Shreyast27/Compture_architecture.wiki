@@ -3,9 +3,9 @@
 * A compiler translates high-level source code (e.g., C++, C) to the ISA for a target processor, The processor directly executes ISA instructions
 * In simple words an Instruction Set Architecture (ISA) defines the communication rules between the hardware and software of the computer. The ISA is a design principle]and is not stored in a computer’s memory.
 * Some things an ISA defines:
- 1. How binary instructions are formatted
- 2. What instructions are available to be processed on a specific hardware setup
- 3. How computer memory is accessed
+   1. How binary instructions are formatted
+   2. What instructions are available to be processed on a specific hardware setup
+   3. How computer memory is accessed
 
 ## Complex Instruction Set Computers (CISC)
 * CISC (Complex Instruction Set Computer) is an ISA design practice that focuses on multi-step instructions and complex, power-consuming hardware. These designs primarily focus on hardware components and binary instruction complexity.
