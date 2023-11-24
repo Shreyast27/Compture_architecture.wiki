@@ -111,6 +111,15 @@ The equivalent machine code in hexadecimal format will be:
 
 **immediate (12):** 12-bit immediate must be extended to 32 bits – always sign-extended to 32-bits before use in an arithmetic operation. We can represent 2^12 different immediates.
 
+**Example:**
+addi x15, x1, -50
+for an addi instruction we have opcode as 0010011 and func3 field as 000.
+X15 is destination register, x1 is source register and -50 represents immediate bits.
+Here -50 in binary form is 110010. Since it is signed number, the remaining bits of immediate field are sign extended(1 is inserted in remaining bit positions).
+![i format example drawio](https://github.com/Shreyast27/Computer-architecture/assets/109354926/ba145493-988a-410f-ba9c-800fc61ab9b3)
+
+
+
 ### U-Type:
 * Sometimes the immediate value may extend 12 bits then we cannot use I-format.
 * So to deal with this a new format called U-format is introduced.
