@@ -25,5 +25,14 @@
 * RISC ISAs usually have fixed-sized instructions and a load/store architecture
 * Example MISP and ARM
 
-
+## MIPS (Microprocessor without Interlocked Pipelined Stages)
+* MIPS belongs to the family of RISC instruction set architecture
+* It is a 32-bit architecture. Registers are 32-bits wide, All instruction types are 32-bits long.
+* It is a lod/store type architecture. 
+   * Load: Read a value from a memory address into a register
+   * Store: Write a value from a register into a memory location
+   * So, to manipulate memory values, a MIPS program must
+   * Load the memory values into registers
+   * Use register-manipulating instructions on the values
+   * Store those values in memory
 
