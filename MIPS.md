@@ -148,61 +148,33 @@ Example: jump to target address 1000
 | add                 | `add $1, $2, $3`     | $1 = $2 + $3                              | Addition of values in registers $2 and $3           |
 | subtract            | `sub $1, $2, $3`     | $1 = $2 - $3                              | Subtraction of value in register $3 from $2        |
 | add immediate      | `addi $1, $2, 100`   | $1 = $2 + 100                             | Addition of immediate value 100 to register $2     |
-| add unsigned       | `addu $1, $2, $3`    | $1 = $2 + $3 (unsigned, no overflow check)| Addition of values without considering overflow    |
-| subtract unsigned  | `subu $1, $2, $3`    | $1 = $2 - $3 (unsigned, no overflow check)| Subtraction of values without considering overflow |
-| Multiply           | `mult $2, $3`        | $hi, $lo = $2 * $3 (result in $hi, $lo)  | Multiplication of values in $2 and $3, result in $hi, $lo|
-| Divide             | `div $2, $3`         | $hi, $lo = $2 / $3 (result in $hi, $lo)  | Multiplies the values in registers $2 and $3 and stores the result in special registers $hi and $lo. The high-order bits go to $hi and the low-order bits to $lo |
-
+| add unsigned       | `addu $1, $2, $3`    | $1 = $2 + $3                              | Addition of values in registers $2 and $3    |
+| subtract unsigned  | `subu $1, $2, $3`    | $1 = $2 - $3                              | Subtraction of values in registers $2 and $3 |
+| Multiply           | `mult $2, $3`        | $hi, $lo = $2 * $3 (result in $hi, $lo)   | Multiplies the values in registers $2 and $3 and stores the result in special registers $hi and $lo. The high-order bits go to $hi and the low-order bits to $lo |
+| Divide             | `div $2, $3`          | $hi, $lo = $2 / $3 (result in $hi, $lo) | Division of value in $2 by $3, quotient in $lo, remainder in $hi|
 
 
 ## 2.Logical Instructions
 
 | Instruction           | Example             | Meaning                  | Explanation                                            |
 |-----------------------|---------------------|--------------------------|--------------------------------------------------------|
-| and                   | `and $1, $2, $3`    | $1 = $2 & $3             | Bitwise AND of values in registers $2 and $3            |
-| or                    | `or $1, $2, $3`     | $1 = $2 \| $3           | Bitwise OR of values in registers $2 and $3             |
+| and                   | `and $1, $2, $3`    | $1 = $2 & $3             | Bitwise AND of values in registers $2 and $3, result is stored in register $1     |
+| or                    | `or $1, $2, $3`     | $1 = $2 \| $3           | Bitwise OR of values in registers $2 and $3, result is stored in register $1             |
 | and immediate        | `andi $1, $2, 100`  | $1 = $2 & 100            | Bitwise AND of value in register $2 and immediate value 100 |
 | shift left logical   | `sll $1, $2, 10`    | $1 = $2 << 10           | Logical left shift of the bits in register $2 by 10 positions |
 | shift right logical  | `srl $1, $2, 10`    | $1 = $2 >> 10           | Logical right shift of the bits in register $2 by 10 positions |
 
-**Explanation:**
-
-- **and:**
-  - Performs a bitwise AND operation between the values in registers $2 and $3.
-  - The result is stored in register $1.
-
-- **or:**
-  - Performs a bitwise OR operation between the values in registers $2 and $3.
-  - The result is stored in register $1.
-
-- **and immediate:**
-  - Performs a bitwise AND operation between the value in register $2 and an immediate value (100 in this case).
-  - The result is stored in register $1.
-
-- **shift left logical (sll):**
-  - Shifts the bits in register $2 to the left by 10 positions.
-  - The vacant positions on the right are filled with zeros.
-  - The result is stored in register $1.
-
-- **shift right logical (srl):**
-  - Shifts the bits in register $2 to the right by 10 positions.
-  - The vacant positions on the left are filled with zeros.
-  - The result is stored in register $1.
-
-These bitwise and shift operations are commonly used for manipulating individual bits or groups of bits in binary representations of data.
-
-
 ## 3.Data Transfer
-Instruction |Example | Meaning
--- | -- | --
-load word | lw $1,100($2) | $1=Memory[$2+100]
-store word | sw $1,100($2) | Memory[$2+100]=$1
-load upper immediate | lui $1,100 | $1=100x2^16
-load address | la $1,label | $1=Address of label
-load immediate | li $1,100 | $1=100
-move from hi | mfhi $2 | $2=hi
-move from lo | move from lo | $2=lo
-move | move $1,$2 | $1=$2
+
+| Instruction              | Example            | Meaning                | Explanation                                               |
+|--------------------------|--------------------|------------------------|-----------------------------------------------------------|
+| load word (lw)           | `lw $1, 100($2)`   | $1 = Memory[$2 + 100]  | Loads a 32-bit word from memory at the address $2 + 100 into register $1|
+| store word (sw)          | `sw $1, 100($2)`   | Memory[$2 + 100] = $1  | Stores the value in register $1 into memory at the address $2 + 100|
+| load upper immediate (lui)| `lui $1, 100`      | $1 = 100 * 2^16       | Loads the immediate value (100) into the upper 16 bits of register $1 |
+| load address (la)        | `la $1, label`     | $1 = Address of label  | Loads the address of the specified label into register $1    |
+| load immediate (li)      | `li $1, 100`       | $1 = 100              | Loads the immediate value (100) into register $1          |
+| move (move)              | `move $1, $2`      | $1 = $2               | Moves the value from register $2 into register $1            |
+
 
 ## 4. Conditional Branch
 Instruction |Example | Meaning
